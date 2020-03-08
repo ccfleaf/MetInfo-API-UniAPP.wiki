@@ -3,10 +3,10 @@
 代码下载：https://github.com/ccfleaf/MetInfo-API-UniAPP
 
 直接把项目中MetInfo-Api的内容复制到你的MetInfo建站根目录下
->api  //接口目录
->>class //前端各页面的接口文件
->>index.php //判断并加载页面接口
->app //应用目录
+>--api  //接口目录
+>>----class //前端各页面的接口文件
+>>----index.php //判断并加载页面接口
+>--app //应用目录
 >>custform //“自定义表单”插件
 >>system/include/class/api.php //API父类，接口目录下各页面的接口继承该类 
 
