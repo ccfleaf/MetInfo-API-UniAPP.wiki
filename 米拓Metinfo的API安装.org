@@ -11,4 +11,5 @@
 |----system/include/class/api.php //API父类，接口目录下各页面的接口继承该类 
 
 登录MetInfo后台，在浏览器中输入 http://xxxx/admin/#/app/custform/?c=install&a=dosql 添加一个“自定义表单”插件，并生成“联系公司”所需要的字段，提供给如下前端页面中“公司”相关信息API的使用。
+
 [[http://www.joymo.cc/uploadfile/2020/0302/20200302123037580.png]]
